@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grama-Suvidha Portal
 
 Android Studio source project for a VTU internship demo app that tracks village development works, project progress, contractor details, citizen feedback, and simple Kannada/English switching.
@@ -31,3 +32,7 @@ Android Studio source project for a VTU internship demo app that tracks village 
 ## Notes
 
 This project intentionally avoids Hilt so it can compile with the Gradle configuration included here without extra dependency injection setup. The repository is wired manually from `MainActivity`.
+=======
+# Gram_Suvidha
+Android Studio source project for a VTU internship demo app that tracks village development works, project progress, contractor details, citizen feedback, and simple Kannada/English switching.
+>>>>>>> 5965ada9c4866e3e2bd7542934c2fa961b7e591e
